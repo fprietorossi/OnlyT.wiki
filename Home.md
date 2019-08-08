@@ -31,9 +31,9 @@ Esta sección describe cada una de las configuraciones en detalle. Tenga en cuen
 
 **Modo automático => Hacer persistente el horario del estudiante** - marque esta casilla si desea mostrar la duración del discurso de un estudiante después de la conclusión del discurso. Esto puede ser útil para el presidente.
 
-**Modo automático => Modo de compatibilidad de JW Library** - si está marcado, OnlyT intentará cooperar con la aplicación JW Library (y la aplicación JW Library Sign Language) sobre el uso de las pantallas. Esto se usa generalmente si desea mostrar el temporizador de cuenta regresiva de la reunión en las pantallas principales de medios. Si usa este modo, se recomienda que tenga un escritorio de Windows negro en los monitores de medios. Ver también JW Library Compatibility.
+**Modo automático => Modo de compatibilidad de JW Library** - si está marcado, OnlyT intentará cooperar con la aplicación JW Library (y la aplicación JW Library Sign Language) sobre el uso de las pantallas. Esto se usa generalmente si desea mostrar el temporizador de cuenta regresiva de la reunión en las pantallas principales de medios. Si usa este modo, se recomienda que tenga un escritorio de Windows negro en los monitores de medios. Ver también [Compatibilidad con JW Library](https://github.com/fprietorossi/OnlyT/wiki/Compatibilidad-con-JW-Library).
 
-Consulte también JwMediaWin, que ofrece una mejor solución para la interoperación entre JW Library y otras aplicaciones de medios como OnlyT.
+Consulte también [JwlMediaWin](https://github.com/AntonyCorbett/JwlMediaWin), que ofrece una mejor solución para la interoperación entre JW Library y otras aplicaciones de medios como OnlyT.
 
 **Modo automático => Generar informes** - marque esta opción para generar informes de tiempo en formato PDF. Los informes se almacenan en la carpeta Documentos\OnlyT\TimingReports. Haga clic en el icono de la carpeta para abrir la carpeta en el Explorador de archivos de Windows. Tenga en cuenta que los informes solo se producen cuando está en modo "Automático" (que cubre las reuniones estándar entre semana y fin de semana). OnlyT utiliza una heurística para determinar si los valores de tiempo corresponden a los de un programa de reunión real, ¡así que no se sorprenda si no genera un informe de prueba!
 
