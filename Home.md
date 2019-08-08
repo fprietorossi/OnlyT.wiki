@@ -4,7 +4,7 @@ También vea esta página traducida al [Inglés](https://github.com/AntonyCorbet
 
 Descargue y ejecute el archivo [OnlyTSetup.exe](https://github.com/AntonyCorbett/OnlyT/releases/latest). OnlyT no instala archivos DLL del sistema, no registra archivos ni se mete con su sistema. Cuando finalice la instalación, ejecute OnlyT desde el acceso directo del escritorio o el menú Inicio de Windows.
 
-Consulte también esta nota sobre Malware.
+Consulte también esta nota sobre [Malware](https://github.com/fprietorossi/OnlyT/wiki/Malware).
 
 # Configuración
 ## En breve
