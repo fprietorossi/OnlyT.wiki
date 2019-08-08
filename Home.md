@@ -63,12 +63,36 @@ Consulte [Informes de tiempo](https://github.com/fprietorossi/OnlyT/wiki/Informe
 
 **Acceso remoto**
 
-OnlyT tiene un servidor web incorporado para proporcionar un reloj en un navegador web (generalmente en un dispositivo remoto) y también para permitir que las aplicaciones móviles controlen las funciones del temporizador. La información sobre las aplicaciones de control remoto de Android e iOS está disponible aquí: [https://www.facebook.com/RemoteForOnlyT/](https://www.facebook.com/RemoteForOnlyT/)
+OnlyT tiene un servidor web incorporado para proporcionar un reloj en un navegador web (generalmente en un dispositivo remoto) y también para permitir que [las aplicaciones móviles](https://github.com/fprietorossi/OnlyT/wiki/Interfaz-de-programaci%C3%B3n-(API)) controlen las funciones del temporizador. La información sobre las aplicaciones de control remoto de Android e iOS está disponible aquí: [https://www.facebook.com/RemoteForOnlyT/](https://www.facebook.com/RemoteForOnlyT/)
 
-Acceso remoto => Puerto : seleccione el puerto en el que escucha el servidor web OnlyT.
+**Acceso remoto => Puerto** - seleccione el puerto en el que escucha el servidor web OnlyT.
 
-Acceso remoto => Reservar puerto : haga clic en este botón para reservar el puerto después de haberlo seleccionado. Se necesita una función administrativa y se le pedirá que se eleve.
+**Acceso remoto => Abrir puerto** - haga clic en este botón para abrir el puerto después de haberlo seleccionado. Se necesita una función administrativa y se le pedirá que se eleve.
 
-Web clock => Enabled - Marque para habilitar el reloj web. Puede ver el temporizador (por ejemplo, en un teléfono o tableta que esté conectado a la misma red que su PC) navegando a http: // [ipaddress] / index (donde "ipaddress" es la dirección IP de su PC). Debe asegurarse de que su PC tenga una dirección IP estática para usar esta función.
+**Reloj Web => Activado** - Marque para habilitar el reloj web. Puede ver el temporizador (por ejemplo, en un teléfono o tableta que esté conectado a la misma red que su PC) navegando a http://[direccion_ip]/index (donde "direccion_ip" es la dirección IP de su PC). Debe asegurarse de que su PC tenga una dirección IP estática para usar esta función.
 
-La URL del reloj web se muestra junto con un código QR correspondiente.
+La URL del reloj web se muestra junto con el correspondiente código QR.
+
+**Aplicaciones remotas => Activado** - marque para habilitar el uso de la API para controlar las funciones OnlyT (por ejemplo, iniciar y detener el temporizador). La información sobre las aplicaciones de control remoto de Android e iOS está disponible aquí: [https://www.facebook.com/RemoteForOnlyT/](https://www.facebook.com/RemoteForOnlyT/)
+
+**Aplicaciones remotas => Limitar** - marque para regular las solicitudes de API cuando sean demasiadas. El valor predeterminado es activado.
+
+**Aplicaciones remotas => Dirección IP** - solo lectura (solo para referencia).
+
+**Aplicaciones remotas => Puerto** - solo lectura (solo para referencia). Consulte la sección Acceso remoto si desea cambiar el puerto.
+
+**Aplicaciones remotas => Código de acceso** - ingrese un código que deben proporcionar los clientes API (opcional).
+
+**Cuenta atrás para reunión => Monitor** - seleccione un monitor en el que mostrar una cuenta regresiva de 5 minutos al comienzo de su reunión. Si está utilizando JW Library para la reproducción de medios, se recomienda que no muestre la cuenta regresiva en los monitores principales. Sin embargo, si elige hacerlo, active el "Modo de compatibilidad con JW Library" y lea la sección Compatibilidad con la biblioteca JW .
+
+Cuenta atrás para reunión => Location - especifique la ubicación en pantalla del panel de cuenta regresiva (solo aplicable cuando el nivel de Zoom es inferior al máximo).
+
+Cuenta atrás para reunión => Zoom level - especifique el tamaño del panel de cuenta regresiva.
+
+Cuenta atrás para reunión => Show frame - marque esta casilla para enmarcar el temporizador de cuenta regresiva (con un borde y fondo graduado).
+
+Cuenta atrás para reunión => Elementos - elija si desea mostrar el marcado, la hora digital o ambos.
+
+Cuenta atrás para reunión => Duration (mins) - especifique la duración del temporizador de cuenta regresiva en minutos. Seleccione de la lista desplegable.
+
+Cuenta atrás para reunión => Horas de inicio de la reunión - especifique las horas de inicio de sus reuniones (1 por línea). El temporizador de cuenta regresiva comienza automáticamente.
