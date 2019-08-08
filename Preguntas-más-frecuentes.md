@@ -7,12 +7,12 @@
 ## Modo de compatibilidad JW
 **P.** La cuenta regresiva no se muestra. O bien, el texto del año no se vuelve a mostrar cuando finaliza la cuenta regresiva.
 
-**A.** Consulte la compatibilidad de la biblioteca JW .
+**A.** Consulte la [Compatibilidad con JW Library](https://github.com/fprietorossi/OnlyT/wiki/Compatibilidad-con-JW-Library).
 
 ## Duración de la cuenta regresiva
 **P.** ¿Se puede cambiar la duración de la cuenta regresiva previa a la reunión?
 
-**R.** No, tiene una duración fija de 5 minutos.
+**R.** Si, por defecto está en 5 minutos, pero se puede modificar desde configuración 
 
 ## Cuenta atrás en el reloj web
 **P.** ¿Se puede mostrar la cuenta regresiva previa a la reunión en el reloj web?
@@ -20,7 +20,7 @@
 **A.** No.
 
 ## Música de fondo
-**P.** ¿Solo T puede reproducir música de fondo?
+**P.** ¿OnlyT puede reproducir música de fondo?
 
 **R.** No. JW Library se utilizará para reproducir música de fondo: tiene una función de reproducción aleatoria de música.
 
@@ -35,11 +35,11 @@
 **A.** La conmutación avanzada del contenido del monitor se logra mejor utilizando conmutadores de hardware o software como OBS.
 
 ## Tiempo de montaje
-**P.** ¿OnlyT solo se puede usar para programar programas de ensamblaje?
+**P.** ¿OnlyT se puede usar para programar programas de asambleas?
 
-**A.** si. Utilice el modo "basado en archivos" y cree un horario de conversación que corresponda a la agenda del día de la asamblea. Vea la wiki para más información.
+**A.** Si. Utilice el modo "basado en archivos" y cree un horario de discursos que corresponda a la agenda del día de la asamblea. Vea la wiki para más información.
 
 ## Calendario de reuniones
-**P.** He seleccionado el modo automático. ¿Por qué los elementos de conversación OnlyT no coinciden con el horario de la reunión?
+**P.** He seleccionado el modo automático. ¿Por qué los discursos de OnlyT no coinciden con el horario de la reunión?
 
-**R.** Como sabrá, las conversaciones entre semana varían en número y duración de una semana a la siguiente. OnlyT recopila los datos requeridos del temporizador de la reunión de una fuente de Internet que luego se almacena en caché localmente durante unas pocas semanas. Asegúrese de tener una conexión a Internet sin filtrar (al menos periódicamente).
+**R.** Como sabrá, los discursos entre semana varían en número y duración de una semana a la siguiente. OnlyT recopila los datos requeridos del temporizador de la reunión de una fuente de Internet que luego se almacena en caché localmente durante unas pocas semanas. Asegúrese de tener una conexión a Internet sin filtrar (al menos periódicamente).
