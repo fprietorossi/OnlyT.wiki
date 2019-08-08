@@ -83,16 +83,58 @@ La URL del reloj web se muestra junto con el correspondiente código QR.
 
 **Aplicaciones remotas => Código de acceso** - ingrese un código que deben proporcionar los clientes API (opcional).
 
-**Cuenta atrás para reunión => Monitor** - seleccione un monitor en el que mostrar una cuenta regresiva de 5 minutos al comienzo de su reunión. Si está utilizando JW Library para la reproducción de medios, se recomienda que no muestre la cuenta regresiva en los monitores principales. Sin embargo, si elige hacerlo, active el "Modo de compatibilidad con JW Library" y lea la sección Compatibilidad con la biblioteca JW .
+**Cuenta atrás para reunión => Monitor** - seleccione un monitor en el que mostrar una cuenta regresiva de 5 minutos al comienzo de su reunión. Si está utilizando JW Library para la reproducción de medios, se recomienda que no muestre la cuenta regresiva en los monitores principales. Sin embargo, si elige hacerlo, active el "Modo de compatibilidad con JW Library" y lea la sección [Compatibilidad con JW Library](https://github.com/fprietorossi/OnlyT/wiki/Compatibilidad-con-JW-Library) .
 
-Cuenta atrás para reunión => Location - especifique la ubicación en pantalla del panel de cuenta regresiva (solo aplicable cuando el nivel de Zoom es inferior al máximo).
+**Cuenta atrás para reunión => Posición** - especifique la ubicación en pantalla del panel de cuenta regresiva (solo aplicable cuando el nivel de Zoom es inferior al máximo).
 
-Cuenta atrás para reunión => Zoom level - especifique el tamaño del panel de cuenta regresiva.
+**Cuenta atrás para reunión => Zoom** - especifique el tamaño del panel de cuenta regresiva.
 
-Cuenta atrás para reunión => Show frame - marque esta casilla para enmarcar el temporizador de cuenta regresiva (con un borde y fondo graduado).
+**Cuenta atrás para reunión => Mostrar marco** - marque esta casilla para enmarcar el temporizador de cuenta regresiva (con un borde y fondo graduado).
 
-Cuenta atrás para reunión => Elementos - elija si desea mostrar el marcado, la hora digital o ambos.
+**Cuenta atrás para reunión => Elementos** - elija si desea mostrar el reloj análogo, digital o ambos.
 
-Cuenta atrás para reunión => Duration (mins) - especifique la duración del temporizador de cuenta regresiva en minutos. Seleccione de la lista desplegable.
+**Cuenta atrás para reunión => Duración (mins)** - especifique la duración del temporizador de cuenta regresiva en minutos. Seleccione de la lista desplegable.
 
-Cuenta atrás para reunión => Horas de inicio de la reunión - especifique las horas de inicio de sus reuniones (1 por línea). El temporizador de cuenta regresiva comienza automáticamente.
+**Cuenta atrás para reunión => Horas de inicio de la reunión** - especifique las horas de inicio de sus reuniones (1 por línea). El temporizador de cuenta regresiva comienza automáticamente.
+
+**Varios => Permitir el cambio a cuenta ascendente** - marque esta casilla para permitir al usuario alternar entre cuenta hacia atrás y cuenta hacia adelante en la ventana principal (haciendo clic en la flecha pequeña en la parte inferior derecha del panel del temporizador).
+
+**Varios => Siempre en la parte superior** - marque esta casilla para permitir que OnlyT permanezca en la parte superior de otras ventanas de aplicaciones. Tenga en cuenta que si se muestra la ventana de medios, Only-T adoptará automáticamente un modo 'siempre en la parte superior' para evitar que la ventana de la aplicación se atasque detrás de la ventana de medios.
+
+**Varios => Nivel de registro** - seleccione un nivel de registro adecuado (el valor predeterminado es "Información"). OnlyT registra cierta información de diagnóstico en un archivo en la carpeta Documentos\OnlyT\Logs. Esto puede ser útil si tiene problemas. Utilice las opciones "Detallado" y "Depuración" solo cuando diagnostique problemas.
+
+**Varios => Idioma** - elija un idioma de interfaz de usuario. Tenga en cuenta que debe cerrar y volver a abrir OnlyT después de realizar un cambio de idioma.
+
+# Operación
+Inicie y detenga el temporizador usando el botón en la ventana principal. Cuando el temporizador está funcionando, no puede modificar la duración de los elementos, navegar a la página de configuración, etc. El tiempo se cuenta hacia atrás en segundos desde la duración inicial. Si la campana está habilitada para un discurso, se muestra un icono de campana en la parte superior izquierda del temporizador y suena una campana automáticamente al final de la duración de la conversación. Puede hacer clic en el icono de la campana para activarlo o desactivarlo.
+
+Haga clic en el botón Configuración en la página principal para mostrar la página Configuración. En la página Configuración, haga clic en el botón Atrás para volver a la página principal. La configuración se guarda automáticamente.
+
+Si la duración de un discurso es editable, use los botones Incremento y Disminución para modificar la duración en incrementos de 1 minuto. Use Ctrl-clic para ajustar el temporizador en incrementos de 15 segundos, o Shift-clic para incrementos de 5 minutos.
+
+Cuando detiene un temporizador, OnlyT avanza automáticamente al siguiente discurso de la lista para que comience a cronometrar nuevamente.
+
+Tenga en cuenta que no puede cerrar la aplicación cuando hay un temporizador activo; primero debes detener el temporizador.
+
+Tenga en cuenta que el sector verde que se muestra en el reloj analógico durante la sincronización representa la duración del discurso actual. En aras de la claridad, cuando un discurso dura más de 60 minutos, el reloj solo muestra el sector durante los últimos 60 minutos del discurso.
+
+## Opciones de línea de comando
+Puede especificar la opción de línea de comandos "/id=" para incluir un identificador único al almacenar la configuración. Por ejemplo, si agrega "/id=Warwick" (sin las comillas) al destino de un acceso directo de escritorio de OnlyT y luego inicia el programa, cualquier configuración que cree será específica del acceso directo "Warwick".
+
+El interruptor "--nogpu" se puede especificar si desea deshabilitar toda la aceleración de gráficos de hardware para la aplicación OnlyT. Esto solo debe usarse si la ventana principal no se representa correctamente (muy ocasionalmente un controlador de dispositivo gráfico es incompatible con las aplicaciones WPF de Microsoft).
+
+El interruptor "--nosettings" se puede especificar si desea deshabilitar el botón "Configuración".
+
+El interruptor "--nomutex" le permite ejecutar múltiples instancias de la aplicación, por ejemplo, si desea usarla como una simple pantalla de reloj en un monitor y como un temporizador en otro. Normalmente, debe asegurarse de que las instancias tengan diferentes valores "/id" (ver arriba) para que las configuraciones se puedan configurar de forma independiente para cada instancia.
+
+# Iniciar sesión
+OnlyT mantiene un registro (un archivo de texto simple) de actividad que puede ser útil si tiene problemas. El registro se almacena en la carpeta Documentos\OnlyT\Logs.
+
+# Apoyo técnico
+Si necesita ayuda, tiene una pregunta o sugerencia, o desea informar un error, hágalo en la página [Problemas](https://github.com/AntonyCorbett/OnlyT/issues) (use el botón **Nuevo problema** y siga las instrucciones). Tenga en cuenta que todos los problemas son de dominio público y la correspondencia es permanente y se puede buscar.
+
+**Importante**
+
+Busque antes de abrir un problema. Siéntase libre de agregar comentarios a los problemas existentes, incluso si están cerrados.
+Restrinja su nuevo problema a un solo tema.
+Envía tanta información como puedas. Al hacer clic en el botón **Nuevo problema**, se obtiene una buena plantilla.
