@@ -113,7 +113,7 @@ La URL del reloj web se muestra junto con el correspondiente código QR.
 
 **Cuenta atrás para reunión => Horas de inicio de la reunión** - especifique las horas de inicio de sus reuniones (1 por línea). El temporizador de cuenta regresiva comienza automáticamente.
 
-## Varios
+### Varios
 
 **Varios => Permitir el cambio a cuenta ascendente** - marque esta casilla para permitir al usuario alternar entre cuenta hacia atrás y cuenta hacia adelante en la ventana principal (haciendo clic en la flecha pequeña en la parte inferior derecha del panel del temporizador).
 
