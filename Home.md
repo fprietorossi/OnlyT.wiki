@@ -53,6 +53,8 @@ Consulte [Informes de tiempo](https://github.com/fprietorossi/OnlyT/wiki/Informe
 
 **Timbre => Volumen** - Ajusta el volumen de la campana del temporizador. Tenga en cuenta que la fuente del audio de la campana es un archivo llamado "bell.mp3"; puede proporcionar un archivo bell.mp3 alternativo si lo desea. El audio se envía al dispositivo de reproducción de audio predeterminado de Windows.
 
+### Ventana del Temporizador
+
 **Ventana del temporizador => Modo de reloj a pantalla completa** - seleccione los elementos que desea mostrar en la ventana del temporizador cuando muestre la hora del día en modo de pantalla completa.
 
 **Ventana del temporizador => Ancho de pantalla dividida** - use el control deslizante para ajustar el ancho del panel del reloj en el modo de temporizador. Tenga en cuenta que si configura el panel del reloj al 100% de ancho, el temporizador nunca se mostrará en la ventana Temporizador (puede usar esta función para mostrar un reloj de pared estándar).
@@ -69,7 +71,7 @@ Consulte [Informes de tiempo](https://github.com/fprietorossi/OnlyT/wiki/Informe
 
 **Ventana del temporizador => Persistir la duración del discurso por** - especifique cuánto tiempo se debe mostrar la duración final de la conversación después de la conclusión de una conversación (esto puede ser útil para el presidente). Esto solo se aplica a las conversaciones con el atributo "persistir", como las conversaciones de los estudiantes en modo automático.
 
-**Acceso remoto**
+### Acceso remoto
 
 OnlyT tiene un servidor web incorporado para proporcionar un reloj en un navegador web (generalmente en un dispositivo remoto) y también para permitir que [las aplicaciones móviles](https://github.com/fprietorossi/OnlyT/wiki/Interfaz-de-programaci%C3%B3n-(API)) controlen las funciones del temporizador. La información sobre las aplicaciones de control remoto de Android e iOS está disponible aquí: [https://www.facebook.com/RemoteForOnlyT/](https://www.facebook.com/RemoteForOnlyT/)
 
@@ -77,9 +79,13 @@ OnlyT tiene un servidor web incorporado para proporcionar un reloj en un navegad
 
 **Acceso remoto => Abrir puerto** - haga clic en este botón para abrir el puerto después de haberlo seleccionado. Se necesita una función administrativa y se le pedirá que se eleve.
 
+### Reloj Web
+
 **Reloj Web => Activado** - Marque para habilitar el reloj web. Puede ver el temporizador (por ejemplo, en un teléfono o tableta que esté conectado a la misma red que su PC) navegando a http://[direccion_ip]/index (donde "direccion_ip" es la dirección IP de su PC). Debe asegurarse de que su PC tenga una dirección IP estática para usar esta función.
 
 La URL del reloj web se muestra junto con el correspondiente código QR.
+
+### Aplicaciones Remotas
 
 **Aplicaciones remotas => Activado** - marque para habilitar el uso de la API para controlar las funciones OnlyT (por ejemplo, iniciar y detener el temporizador). La información sobre las aplicaciones de control remoto de Android e iOS está disponible aquí: [https://www.facebook.com/RemoteForOnlyT/](https://www.facebook.com/RemoteForOnlyT/)
 
@@ -90,6 +96,8 @@ La URL del reloj web se muestra junto con el correspondiente código QR.
 **Aplicaciones remotas => Puerto** - solo lectura (solo para referencia). Consulte la sección Acceso remoto si desea cambiar el puerto.
 
 **Aplicaciones remotas => Código de acceso** - ingrese un código que deben proporcionar los clientes API (opcional).
+
+### Cuenta atrás para reunión
 
 **Cuenta atrás para reunión => Monitor** - seleccione un monitor en el que mostrar una cuenta regresiva de 5 minutos al comienzo de su reunión. Si está utilizando JW Library para la reproducción de medios, se recomienda que no muestre la cuenta regresiva en los monitores principales. Sin embargo, si elige hacerlo, active el "Modo de compatibilidad con JW Library" y lea la sección [Compatibilidad con JW Library](https://github.com/fprietorossi/OnlyT/wiki/Compatibilidad-con-JW-Library) .
 
@@ -104,6 +112,8 @@ La URL del reloj web se muestra junto con el correspondiente código QR.
 **Cuenta atrás para reunión => Duración (mins)** - especifique la duración del temporizador de cuenta regresiva en minutos. Seleccione de la lista desplegable.
 
 **Cuenta atrás para reunión => Horas de inicio de la reunión** - especifique las horas de inicio de sus reuniones (1 por línea). El temporizador de cuenta regresiva comienza automáticamente.
+
+## Varios
 
 **Varios => Permitir el cambio a cuenta ascendente** - marque esta casilla para permitir al usuario alternar entre cuenta hacia atrás y cuenta hacia adelante en la ventana principal (haciendo clic en la flecha pequeña en la parte inferior derecha del panel del temporizador).
 
