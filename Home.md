@@ -17,6 +17,8 @@ Esta sección describe cada una de las configuraciones en detalle. Tenga en cuen
 
 **Principal => Monitor** : OnlyT muestra todos los dispositivos de visualización conectados a su PC. Seleccione uno para que la ventana del temporizador sea visible para el discursante. Establezca en "Ninguno" si no es necesario.
 
+**Principal => Mostrar en una ventana** : Marque esta casilla si desea mostrar el temporizador en una ventana móvil/ajustable en lugar de en un monitor específico. Esto puede resultar útil cuando desee incluir el temporizador en una escena compuesta para su transmisión. Tenga en cuenta que algunas de las opciones de estilo del temporizador no están disponibles cuando se utiliza este modo.
+
 **Principal => Modo** : Elija un modo de funcionamiento (manual, basado en archivos o automático). El modo de funcionamiento determina cómo se obtienen cada parte de la reunión. En el modo Manual, no hay partes de reunión y debe especificar la hora de cada parte manualmente (utilizando los botones "incrementar" y "disminuir" en la ventana principal). En el modo automático (predeterminado), OnlyT elige las partes de la reunión en función de la fecha actual. Tenga en cuenta que el modo automático _requiere una conexión a Internet sin filtrar_ para que OnlyT pueda descargar periódicamente los horarios de las reuniones. En el modo basado en archivos, puede especificar un archivo xml llamado "talk_schedule.xml" que contiene las partes de la reunión, almacenado en su carpeta "Documentos\OnlyT". Un archivo xml de muestra está contenido en la raíz de la carpeta de instalación de OnlyT; debe modificarlo para adaptarlo a sus necesidades y copiarlo a su carpeta "Documentos\OnlyT". El modo basado en archivos es para usuarios avanzados.
 
 **Principal => Formato de reloj digital** : Especifique el formato del reloj digital en la ventana del temporizador. OnlyT detecta automáticamente su configuración regional al inicio, pero puede anularla aquí. Tenga en cuenta que si elige mostrar las designaciones "am/pm", los segundos no se muestran (para mejorar la legibilidad).
@@ -53,7 +55,7 @@ Consulte [Informes de tiempo](https://github.com/fprietorossi/OnlyT/wiki/Informe
 
 **Timbre => Volumen** : Ajusta el volumen de la campana del temporizador. Tenga en cuenta que la fuente del audio de la campana es un archivo llamado "bell.mp3"; puede proporcionar un archivo bell.mp3 alternativo si lo desea. El audio se envía al dispositivo de reproducción de audio predeterminado de Windows.
 
-### Ventana del Temporizador
+### Ventana del temporizador
 
 **Ventana del temporizador => Modo de reloj a pantalla completa** : seleccione los elementos que desea mostrar en la ventana del temporizador cuando muestre la hora del día en modo de pantalla completa.
 
@@ -77,7 +79,7 @@ Consulte [Informes de tiempo](https://github.com/fprietorossi/OnlyT/wiki/Informe
 
 **Ventana del temporizador => Reloj plano** : marque esta opción para mostrar el reloj analógico sin los efectos 3D (¡una diferencia sutil!)
 
-**Ventana del temporizador => Persistir la duración del discurso por** : especifique cuánto tiempo debe mostrarse la duración final de la conversación después de la conclusión de una conversación (esto puede ser útil para el presidente). Esto solo se aplica a charlas con el atributo "persistir", como las charlas de estudiantes en modo Automático.
+**Ventana del temporizador => Persistir la duración del discurso por** : especifique cuánto tiempo debe mostrarse la duración final del discurso después de la conclusión del discurso (esto puede ser útil para el presidente). Esto solo se aplica a discursos con el atributo "persistir", como los discursos estudiantiles en modo Automático.
 
 ### Acceso remoto
 
